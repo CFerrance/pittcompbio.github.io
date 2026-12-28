@@ -1,0 +1,8 @@
+---
+title: "Projects"
+toc: false
+---
+
+The page will direct to the Genomics, Protein, and Bioimage Analysis projects.
+
+Additionally it will link to the [in-depth notebooks](notebooks/index.qmd)

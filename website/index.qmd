@@ -1,7 +1,9 @@
 ---
-title: "My Website"
+title: "Computational Biology at Pitt"
 toc: false
 ---
+
+Welcome to the Computational Biology at Pitt website!
 
 Welcome to your [Quarto](https://quarto.org/) starter site.
 Replace this homepage in `website/index.qmd` with your project overview, documentation, or research summary.

@@ -1,0 +1,6 @@
+---
+title: "Computational Biology Research at Pitt"
+toc: false
+---
+
+This page will contain the research spotlights!
